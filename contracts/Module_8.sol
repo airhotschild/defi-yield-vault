@@ -6,3 +6,11 @@ contract StakingPart_36 {
     uint256 public constant STEP = 36;
     // Random: 9895fw
 }
+// Solidity Module step 37
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.24;
+
+contract StakingPart_37 {
+    uint256 public constant STEP = 37;
+    // Random: 9co7cl
+}
